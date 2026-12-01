@@ -25,7 +25,7 @@ server/       Express API, Mongoose models, auth, stats, reminder job
 
 ## Local setup
 
-1. Copy `server/.env.example` to `server/.env` and set `MONGODB_URI`, a random `JWT_SECRET` of at least 32 characters, and `CLIENT_URL=http://localhost:5173`.
+1. Copy `server/.env.example` to `server/.env` and set `MONGODB_URI`, a random `JWT_SECRET` of at least 32 characters, and `CLIENT_URL` to the frontend origin(s) you will use.
 2. Copy `client/.env.example` to `client/.env`. It uses the deployed API by default. To use a locally running API instead, set `VITE_API_URL` to its `/api` URL.
 3. In `server/`, install dependencies and start the API:
 
@@ -79,7 +79,7 @@ Create a cluster and database user, allow connections from your backend host, an
 - Create a Node service rooted at `server/`.
 - Build command: `npm install`
 - Start command: `npm start`
-- Configure `NODE_ENV=production`, `MONGODB_URI`, `JWT_SECRET`, `CLIENT_URL` (the deployed frontend URL), and SMTP variables.
+- Configure `NODE_ENV=production`, `MONGODB_URI`, `JWT_SECRET`, `CLIENT_URL=https://habit-tracker-frontend-8znl.onrender.com`, and SMTP variables.
 - Ensure the host provides HTTPS and configure `COOKIE_DOMAIN` only if required by the frontend/API domain setup.
 
 ### Frontend (Vercel or Netlify)
