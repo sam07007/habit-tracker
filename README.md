@@ -26,7 +26,7 @@ server/       Express API, Mongoose models, auth, stats, reminder job
 ## Local setup
 
 1. Copy `server/.env.example` to `server/.env` and set `MONGODB_URI`, a random `JWT_SECRET` of at least 32 characters, and `CLIENT_URL=http://localhost:5173`.
-2. Copy `client/.env.example` to `client/.env`. The default API URL works with the local backend.
+2. Copy `client/.env.example` to `client/.env`. It uses the deployed API by default. To use a locally running API instead, set `VITE_API_URL` to its `/api` URL.
 3. In `server/`, install dependencies and start the API:
 
    ```sh
@@ -44,7 +44,7 @@ server/       Express API, Mongoose models, auth, stats, reminder job
 
 5. Open `http://localhost:5173`. On the first visit, HabitFlow automatically signs in to the seeded demo account (`demo@habitflow.app`). To load its data, run `npm run seed` from `server/`; the demo password is `HabitFlowDemo1`. After signing out, the login form stays available for personal accounts.
 
-The API health check is `http://localhost:5000/api/health`. Password reset and reminder emails require SMTP settings in `server/.env` (`SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `EMAIL_FROM`). The reminder job checks each user's local timezone once per minute and emails only habits not already checked in that day.
+The deployed API health check is `https://habit-tracker-m5gy.onrender.com/api/health`. Password reset and reminder emails require SMTP settings in `server/.env` (`SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `EMAIL_FROM`). The reminder job checks each user's local timezone once per minute and emails only habits not already checked in that day.
 
 ## Environment variables
 
