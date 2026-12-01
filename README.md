@@ -44,7 +44,7 @@ server/       Express API, Mongoose models, auth, stats, reminder job
 
 5. Open `http://localhost:5173`. On the first visit, HabitFlow automatically signs in to the seeded demo account (`demo@habitflow.app`). To load its data, run `npm run seed` from `server/`; the demo password is `HabitFlowDemo1`. After signing out, the login form stays available for personal accounts.
 
-The deployed API health check is `https://habit-tracker-m5gy.onrender.com/api/health`. Password reset and reminder emails require SMTP settings in `server/.env` (`SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `EMAIL_FROM`). The reminder job checks each user's local timezone once per minute and emails only habits not already checked in that day.
+The deployed API health check is `https://habit-tracker-backend-yvp3.onrender.com/api/health`. Password reset and reminder emails require SMTP settings in `server/.env` (`SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `EMAIL_FROM`). The reminder job checks each user's local timezone once per minute and emails only habits not already checked in that day.
 
 ## Environment variables
 
